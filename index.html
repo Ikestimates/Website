@@ -59,8 +59,8 @@ section{padding-block:clamp(64px,9vw,120px)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <style>
-.topbar{position:fixed;inset:0 0 auto 0;z-index:50;background:#0F3279;color:#fff;transform:translateY(-100%);transition:transform .25s ease,box-shadow .25s ease;box-shadow:none}
-.topbar.show{transform:none;box-shadow:0 6px 20px -12px rgba(5,15,40,.6)}
+.topbar{position:fixed;inset:0 0 auto 0;z-index:50;background:#0F3279;color:#fff;transform:translateY(-100%);visibility:hidden;transition:transform .25s ease,box-shadow .25s ease,visibility 0s linear .25s;box-shadow:none}
+.topbar.show{transform:none;visibility:visible;transition:transform .25s ease,box-shadow .25s ease,visibility 0s;box-shadow:0 6px 20px -12px rgba(5,15,40,.6)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
 .topbar .brand .logo{width:38px;height:38px;border-radius:9px}
 .topbar .brand .logo img{width:27px}
@@ -88,8 +88,8 @@ section{padding-block:clamp(64px,9vw,120px)}
 
 <style>
 .hero{position:relative;background-color:var(--blue);color:#fff;overflow:hidden;
-  background-image:linear-gradient(rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.09) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);
-  background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:-1px -1px}
+  background-image:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><path d='M24 0V120M48 0V120M72 0V120M96 0V120M0 24H120M0 48H120M0 72H120M0 96H120' stroke='%23fff' stroke-opacity='.04' stroke-width='1' shape-rendering='crispEdges' fill='none'/><path d='M0 0.5H120M0.5 0V120' stroke='%23fff' stroke-opacity='.09' stroke-width='1' shape-rendering='crispEdges' fill='none'/></svg>");
+  background-size:120px 120px;background-position:-1px -1px}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(15,50,121,.55));pointer-events:none}
 .top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
@@ -848,10 +848,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;
     r.addEventListener('click',function(){pinned=pinned===r.dataset.k?null:r.dataset.k;hl(pinned);});
     r.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();r.click();}});
   });
-  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&document.visibilityState!=='hidden'){
     document.querySelectorAll('.tally td[data-steps]').forEach(function(td){
-      var steps=JSON.parse(td.dataset.steps),dp=+td.dataset.dp,cur=0;
+      var steps=JSON.parse(td.dataset.steps),dp=+td.dataset.dp,cur=0,fin=td.textContent;
       td.textContent=(0).toFixed(dp);
+      setTimeout(function(){td.textContent=fin;},(steps[steps.length-1][0]+.25)*1000+700);
       steps.forEach(function(s){
         setTimeout(function(){
           var from=cur,to=s[1],t0=null;

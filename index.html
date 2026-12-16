@@ -13,10 +13,11 @@
 <meta property="og:image" content="https://ikestimates.co.uk/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1747A6">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "ikestimates", "description": "Freelance quantity surveying for suspended ceiling, drylining and partition subcontractors: take-offs, tender pricing, valuations, variations and final accounts.", "url": "https://ikestimates.co.uk/", "email": "hello@ikestimates.co.uk", "telephone": "+447951906227", "image": "https://ikestimates.co.uk/og.png", "areaServed": {"@type": "Country", "name": "United Kingdom"}, "knowsAbout": ["Suspended ceilings", "Drylining", "Partitions", "Quantity take-off", "SMM7", "NRM2"], "makesOffer": {"@type": "Offer", "description": "First two jobs priced free of charge"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "ikestimates", "description": "Freelance quantity surveying for suspended ceiling, drylining and partition subcontractors: take-offs, tender pricing, valuations, variations and final accounts.", "url": "https://ikestimates.co.uk/", "email": "hello@ikestimates.co.uk", "telephone": "+447951906227", "image": "https://ikestimates.co.uk/og.png", "logo": "https://ikestimates.co.uk/img/logo-full.png", "areaServed": {"@type": "Country", "name": "United Kingdom"}, "knowsAbout": ["Suspended ceilings", "Drylining", "Partitions", "Quantity take-off", "SMM7", "NRM2"], "makesOffer": {"@type": "Offer", "description": "First two jobs priced free of charge"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do you work with our existing team?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you have estimators or QSs, I'm extra capacity when they're busy and work comes back in your format for them to check. If you don't, I can cover the role job by job."}}, {"@type": "Question", "name": "What kind of work can you take on?", "acceptedAnswer": {"@type": "Answer", "text": "Anything commercial on ceilings and drylining packages: take-offs, tender pricing, bill checks, valuations, applications, variations, cost and value reports and final accounts."}}, {"@type": "Question", "name": "How quickly do I get it back?", "acceptedAnswer": {"@type": "Answer", "text": "The return date is agreed before I start, based on the size of the job and your deadline. Tell me when you need it when you send it over."}}, {"@type": "Question", "name": "What do you need from me?", "acceptedAnswer": {"@type": "Answer", "text": "PDF drawings and the specification for tenders. For post-contract work, the contract sum analysis or bill, previous valuations and any instructions. Send what you have and I'll ask for anything missing."}}, {"@type": "Question", "name": "What software do you use?", "acceptedAnswer": {"@type": "Answer", "text": "Take-offs are measured in Bluebeam Revu and everything is delivered in Excel, so you can open, check and edit it all."}}, {"@type": "Question", "name": "How are fees worked out?", "acceptedAnswer": {"@type": "Answer", "text": "A fixed price per job, quoted before I start. Your first two jobs are free. No retainer and no contract."}}, {"@type": "Question", "name": "Whose rates do you use?", "acceptedAnswer": {"@type": "Answer", "text": "Yours, if you send them. Otherwise I build rates up from labour and materials for you to check before anything goes out."}}, {"@type": "Question", "name": "Where are you based?", "acceptedAnswer": {"@type": "Answer", "text": "In the UK. Everything is done from drawings and records, so I can support jobs anywhere in the country."}}, {"@type": "Question", "name": "Are my drawings and figures kept confidential?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Drawings, prices and job records are only used for your work and are never shared."}}, {"@type": "Question", "name": "Are you qualified?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. I'm a RICS-qualified quantity surveyor with years of commercial experience in suspended ceilings and drylining."}}]}</script>
 <style>
 @font-face{font-family:"Archivo";src:url(fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
@@ -64,7 +65,9 @@ section{padding-block:clamp(64px,9vw,120px)}
 .hero::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(15,50,121,.55));pointer-events:none}
 .top{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.brand svg{width:34px;height:34px}
+.brand .logo{width:48px;height:48px;border-radius:11px;background:#fff;display:grid;place-items:center;flex:none;box-shadow:0 4px 14px -6px rgba(5,15,40,.5)}
+.brand .logo img{width:34px;height:auto}
+.brand .ik{color:#9CC3FF}
 .brand b{font-weight:800;font-stretch:78%;font-size:1.5rem;letter-spacing:-.01em;line-height:1}
 .brand small{display:block;font-size:.8rem;opacity:.75;font-weight:500;margin-top:2px;letter-spacing:.01em}
 .top nav{display:flex;align-items:center;gap:26px;font-size:.97rem}
@@ -142,8 +145,8 @@ section{padding-block:clamp(64px,9vw,120px)}
 <header class="hero">
   <div class="wrap top">
     <a class="brand" href="#main" aria-label="ikestimates home">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="12" fill="#fff"/><rect x="14" y="14" width="36" height="36" fill="#FFD23F"/><path d="M26 14v36M38 14v36M14 26h36M14 38h36" stroke="#0E1726" stroke-width="2.5"/></svg>
-      <span><b>ikestimates</b><small>QS Consultancy</small></span>
+      <span class="logo"><img src="img/mark-120.png" alt="" width="34" height="33"></span>
+      <span><b><span class="ik">ik</span>estimates</b><small>QS Consultancy</small></span>
     </a>
     <nav aria-label="Main">
       <a class="hide-sm" href="#services">Services</a>

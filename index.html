@@ -59,7 +59,7 @@ section{padding-block:clamp(64px,9vw,120px)}
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <style>
-.topbar{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(15,50,121,.96);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);color:#fff;transform:translateY(-100%);transition:transform .25s ease,box-shadow .25s ease;box-shadow:none}
+.topbar{position:fixed;inset:0 0 auto 0;z-index:50;background:#0F3279;color:#fff;transform:translateY(-100%);transition:transform .25s ease,box-shadow .25s ease;box-shadow:none}
 .topbar.show{transform:none;box-shadow:0 6px 20px -12px rgba(5,15,40,.6)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px}
 .topbar .brand .logo{width:38px;height:38px;border-radius:9px}
@@ -164,6 +164,7 @@ section{padding-block:clamp(64px,9vw,120px)}
 @media (max-width:980px){
   .hero-in{grid-template-columns:1fr;padding-bottom:110px}
   .sheet{transform:none}
+  .stage{perspective:none}
   .tally{right:12px;bottom:-60px}
   .top nav .hide-sm{display:none}
 }
